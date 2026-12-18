@@ -1,5 +1,5 @@
 import "./Hero.css";
-import img1 from "./images/hero-new1.png";
+import img1 from "./images/hero-new1.jpeg";
 import img2 from "./images/img-intro.png";
 
 const heroPoints = [
